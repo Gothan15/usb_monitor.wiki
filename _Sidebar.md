@@ -1,0 +1,7 @@
+- [[Home]]
+- [[Instalación del panel]]
+- [[Agentes: instalación y enrolamiento]]
+- [[Guía del panel]]
+- [[App de escritorio y modo servidor dedicado]]
+- [[Desinstalación]]
+- [[Problemas frecuentes]]
